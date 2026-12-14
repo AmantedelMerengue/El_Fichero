@@ -95,6 +95,19 @@ nav .botg:hover{
     background-image: linear-gradient(rgb(5, 105, 27));
 }
 
+ruleta img{
+    animation: girar 2s linear infinite;
+}
+
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 
 /* =========================
    HERO
