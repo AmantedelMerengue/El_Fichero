@@ -2,26 +2,6 @@
    FUNCIÓN: MENSAJE DE BIENVENIDA
 ================================== */
 
-function mostrarMensaje() {
-
-    alert("Perdiste pero vuelve a intertarlo");
-
-}
-
-let container = document.querySelector(".conRuleta");
-let btn = document.getElementById("spin");
-let number = Math.ceil(Math.random() * 1000);
-
-let clicks = 0;
-btn.onclick = function () {
-  clicks += 1;
-  if(clicks == 1 ){
-	container.style.transform = "rotate(" + number + "deg)";
-	number += Math.ceil(Math.random() * 1000);
-  }
-}
-
-
 /* ==================================
    FUNCIÓN: SERVICIOS
 ================================== */
