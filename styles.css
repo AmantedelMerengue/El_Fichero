@@ -102,6 +102,7 @@ nav .botg:hover{
     animation: girar 5s linear infinite;
 }
 
+
 @keyframes girar {
   from {
     transform: rotate(0deg);
