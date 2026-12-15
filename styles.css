@@ -96,6 +96,7 @@ nav .botg:hover{
 }
 
 .imagen {
+    display: flex;
     animation: girar 2s linear infinite;
 }
 
