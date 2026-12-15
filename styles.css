@@ -95,7 +95,7 @@ nav .botg:hover{
     background-image: linear-gradient(rgb(5, 105, 27));
 }
 
-ruleta img{
+.ruleta img{
     animation: girar 2s linear infinite;
 }
 
