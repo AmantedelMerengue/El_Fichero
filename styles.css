@@ -95,8 +95,10 @@ nav .botg:hover{
     background-image: linear-gradient(rgb(5, 105, 27));
 }
 
-.imagen {
+.wpk {
     display: flex;
+}
+.imagen {
     animation: girar 2s linear infinite;
 }
 
